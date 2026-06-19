@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="An immersive journey through Formula 1 engineering, history, circuits and cultural impact." />
+  <title>Apex — Anatomy of Formula 1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;0,900;1,700&family=DM+Mono:wght@300;400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Apex home"><span>A</span>PEX</a>
+    <nav aria-label="Primary navigation">
+      <a href="#anatomy">Anatomy</a><a href="#history">History</a><a href="#grid">Grid</a><a href="#legends">Legends</a><a href="#circuits">Circuits</a>
+    </nav>
+    <span class="nav-status"><i></i> Lights out</span>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">The pinnacle of motorsport</p>
+        <h1 aria-label="Built to defy the possible"><span>BUILT TO</span><span class="outline">DEFY THE</span><span>POSSIBLE.</span></h1>
+        <p class="hero-intro reveal">Twenty drivers. Ten teams. One relentless pursuit of the final thousandth.</p>
+      </div>
+
+      <div class="hero-stage" aria-label="Stylised Formula 1 car illustration">
+        <div class="speed-lines" aria-hidden="true"></div>
+        <svg class="hero-car" viewBox="0 0 1400 430" role="img" aria-labelledby="car-title car-desc">
+          <title id="car-title">Modern Formula 1 race car</title><desc id="car-desc">A stylised side view of a red Formula 1 car moving at speed.</desc>
+          <defs>
+            <linearGradient id="red" x1="0" x2="1"><stop stop-color="#ff3b25"/><stop offset=".55" stop-color="#d80c00"/><stop offset="1" stop-color="#790900"/></linearGradient>
+            <linearGradient id="metal" x1="0" x2="1"><stop stop-color="#f5f0e8"/><stop offset="1" stop-color="#777"/></linearGradient>
+            <filter id="shadow"><feGaussianBlur stdDeviation="14"/></filter>
+          </defs>
+          <ellipse cx="720" cy="365" rx="570" ry="25" fill="#e51b0b" opacity=".32" filter="url(#shadow)"/>
+          <g class="car-body">
+            <path d="M236 304 L340 280 L505 264 L612 198 Q680 140 786 155 L880 228 L1120 254 L1244 305 L1195 330 L406 330 Z" fill="url(#red)"/>
+            <path d="M620 201 Q704 135 797 166 L855 228 L784 230 L733 191 L663 220Z" fill="#090b0d"/>
+            <path d="M722 183 Q763 142 798 166 L855 228 L825 228 L774 189Z" fill="#22282b"/>
+            <path d="M611 202 L515 258 L326 280 L237 307 L198 299 L341 254 L544 226Z" fill="#f32012"/>
+            <path d="M807 232 L1095 252 L1236 304 L1170 313 L895 283Z" fill="#b70d05"/>
+            <path d="M468 288 L890 281 L1060 326 L420 327Z" fill="#121416"/>
+            <path d="M126 293 H355 L344 318 H116 L78 310Z" fill="#131517"/>
+            <path d="M1120 274 H1297 L1319 294 H1143Z" fill="#16181a"/>
+            <path d="M1148 265 L1266 262 L1278 277 L1157 285Z" fill="#ed2013"/>
+            <path d="M554 225 L610 191 L644 198 L595 244Z" fill="#f4efe7" opacity=".9"/>
+            <path d="M620 208 L632 139 L656 139 L674 213Z" fill="#111315"/>
+            <path d="M625 139 Q650 96 681 142" fill="none" stroke="#ef2013" stroke-width="9"/>
+            <circle cx="862" cy="264" r="7" fill="#f4efe7"/><text x="886" y="274" fill="#f4efe7" font-family="Barlow Condensed" font-size="43" font-weight="800">01</text>
+          </g>
+          <g class="wheel rear"><circle cx="1048" cy="310" r="87" fill="#080909" stroke="#27292b" stroke-width="13"/><circle cx="1048" cy="310" r="48" fill="#17191b" stroke="#ff3b25" stroke-width="5"/><circle cx="1048" cy="310" r="21" fill="#9da2a5"/><path d="M1004 310h88M1048 266v88M1017 279l62 62M1079 279l-62 62" stroke="#555" stroke-width="7"/></g>
+          <g class="wheel front"><circle cx="366" cy="310" r="87" fill="#080909" stroke="#27292b" stroke-width="13"/><circle cx="366" cy="310" r="48" fill="#17191b" stroke="#ff3b25" stroke-width="5"/><circle cx="366" cy="310" r="21" fill="#9da2a5"/><path d="M322 310h88M366 266v88M335 279l62 62M397 279l-62 62" stroke="#555" stroke-width="7"/></g>
+        </svg>
+      </div>
+
+      <div class="hero-meta reveal"><span>Scroll to ignite</span><div class="scroll-line"><i></i></div><span>1950 — ∞</span></div>
+    </section>
+
+    <section class="v8-sound" aria-labelledby="sound-title">
+      <div class="sound-copy">
+        <p class="section-index">SOUND ARCHIVE / 2007</p>
+        <h2 id="sound-title">THE V8<br><span>SCREAM.</span></h2>
+        <p>Inspired by the naturally aspirated 2.4-litre V8 era: light, immediate and climbing toward 19,000 RPM.</p>
+      </div>
+      <div class="sound-console">
+        <div class="sound-top"><span>F1 / V8 / NA</span><strong id="rpmReadout">8,000 <small>RPM</small></strong></div>
+        <div class="waveform" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <label for="throttle">Throttle <span>Idle</span><span>Limiter</span></label>
+        <input id="throttle" type="range" min="8000" max="19000" step="100" value="8000" disabled />
+        <button id="engineToggle" type="button" aria-pressed="false"><span class="play-icon"></span><b>Start the V8</b><i>Sound on</i></button>
+        <p class="sound-note">Synthesised tribute — not a race recording</p>
+      </div>
+    </section>
+
+    <section class="manifesto section-pad">
+      <p class="section-index">01 / ENGINEERING</p>
+      <div class="manifesto-copy reveal"><span class="red">1,000 horsepower.</span> 15,000 components. Built not as a car, but as a precisely choreographed system where air, carbon, combustion and code meet at 350 km/h.</div>
+    </section>
+
+    <section class="anatomy" id="anatomy">
+      <div class="anatomy-sticky">
+        <div class="anatomy-heading"><p class="eyebrow">Inside the machine</p><h2>ANATOMY<br><span>OF SPEED</span></h2></div>
+        <div class="exploded-car" aria-hidden="true">
+          <svg viewBox="0 0 1000 620">
+            <g class="part part-wing" data-part="0"><path d="M82 420h210l-18 32H68zM110 384h155l17 25H91z" fill="#de1c10"/><path d="M120 340h15v110h-15zM245 348h14v100h-14z" fill="#707477"/></g>
+            <g class="part part-chassis" data-part="1"><path d="M250 375 L395 330 L480 218 Q540 162 610 222 L690 320 L823 364 L792 415 L287 415Z" fill="url(#red)"/><path d="M478 220 Q540 155 610 222 L655 318 L585 310 L550 245 L505 320Z" fill="#171a1d"/><path d="M405 336 L474 235 L505 320 L470 382Z" fill="#f1ece4" opacity=".88"/></g>
+            <g class="part part-power" data-part="2"><rect x="640" y="250" width="152" height="112" rx="18" fill="#25292c" stroke="#777" stroke-width="3"/><path d="M670 278h92v14h-92zm0 27h92v14h-92zm0 27h55v14h-55z" fill="#e32316"/><circle cx="758" cy="334" r="16" fill="#d7d6d2"/></g>
+            <g class="part part-rear" data-part="3"><path d="M780 357h154l22 38H796zM815 320h115l12 25H806z" fill="#bd150b"/><path d="M829 320h12v76h-12zM909 320h12v76h-12z" fill="#6d7173"/></g>
+            <g class="part part-wheel p-wheel-1" data-part="4"><circle cx="272" cy="436" r="76" fill="#0a0b0c" stroke="#292d30" stroke-width="14"/><circle cx="272" cy="436" r="35" fill="#d7d6d2"/></g>
+            <g class="part part-wheel p-wheel-2" data-part="4"><circle cx="806" cy="436" r="76" fill="#0a0b0c" stroke="#292d30" stroke-width="14"/><circle cx="806" cy="436" r="35" fill="#d7d6d2"/></g>
+          </svg>
+        </div>
+        <div class="anatomy-notes">
+          <article class="active"><span>01</span><h3>Front wing</h3><p>Directs the first contact with airflow, generating load while conditioning the wake around the tyres.</p></article>
+          <article><span>02</span><h3>Carbon monocoque</h3><p>A moulded survival cell engineered for immense stiffness, low weight and extraordinary crash protection.</p></article>
+          <article><span>03</span><h3>Hybrid power unit</h3><p>A 1.6-litre turbo V6 paired with electrical energy recovery converts fuel, heat and braking into acceleration.</p></article>
+          <article><span>04</span><h3>Aerodynamic surfaces</h3><p>Every curve manages pressure. Floor, diffuser and wings press the car into the circuit without adding mass.</p></article>
+          <article><span>05</span><h3>Tyres & brakes</h3><p>The only four contact patches translate every engineering decision into grip, temperature and lap time.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="history section-pad" id="history">
+      <div class="section-head"><div><p class="section-index">02 / LEGACY</p><h2>SEVEN DECADES<br>AT FULL THROTTLE</h2></div><p>From front-engined aluminium machines to computer-modelled carbon hybrids, Formula 1 has always made the future visible first.</p></div>
+      <div class="timeline" role="list">
+        <article role="listitem" class="reveal"><span>1950</span><div class="era-visual era-50"><i></i></div><h3>The world championship begins</h3><p>Silverstone hosts the first round of the inaugural FIA Formula One World Championship.</p></article>
+        <article role="listitem" class="reveal"><span>1968</span><div class="era-visual era-68"><i></i></div><h3>Wings reshape racing</h3><p>Aerodynamic downforce changes the fundamental relationship between speed and grip.</p></article>
+        <article role="listitem" class="reveal"><span>1981</span><div class="era-visual era-81"><i></i></div><h3>Carbon takes over</h3><p>The carbon-fibre monocoque introduces a new standard of lightness, stiffness and safety.</p></article>
+        <article role="listitem" class="reveal"><span>2014</span><div class="era-visual era-14"><i></i></div><h3>The hybrid era</h3><p>Turbocharged V6 power units combine combustion and energy recovery with exceptional efficiency.</p></article>
+      </div>
+    </section>
+
+    <section class="grid-section section-pad" id="grid">
+      <div class="section-head"><div><p class="section-index">03 / THE 2026 GRID</p><h2>ELEVEN TEAMS.<br>ONE TARGET.</h2></div><p>Twenty-two drivers line up for a new rules era. Select a team to meet its pairing.</p></div>
+      <div class="team-grid">
+        <article style="--team:#00a19c"><span>01</span><h3>Mercedes</h3><div><p>George Russell <b>63</b></p><p>Kimi Antonelli <b>12</b></p></div></article>
+        <article style="--team:#e80020"><span>02</span><h3>Ferrari</h3><div><p>Charles Leclerc <b>16</b></p><p>Lewis Hamilton <b>44</b></p></div></article>
+        <article style="--team:#ff8700"><span>03</span><h3>McLaren</h3><div><p>Lando Norris <b>1</b></p><p>Oscar Piastri <b>81</b></p></div></article>
+        <article style="--team:#3953cc"><span>04</span><h3>Red Bull Racing</h3><div><p>Max Verstappen <b>3</b></p><p>Isack Hadjar <b>6</b></p></div></article>
+        <article style="--team:#ff1684"><span>05</span><h3>Alpine</h3><div><p>Pierre Gasly <b>10</b></p><p>Franco Colapinto <b>43</b></p></div></article>
+        <article style="--team:#6692ff"><span>06</span><h3>Racing Bulls</h3><div><p>Liam Lawson <b>30</b></p><p>Arvid Lindblad <b>41</b></p></div></article>
+        <article style="--team:#d6d6d6"><span>07</span><h3>Haas</h3><div><p>Esteban Ocon <b>31</b></p><p>Oliver Bearman <b>87</b></p></div></article>
+        <article style="--team:#00a3e0"><span>08</span><h3>Williams</h3><div><p>Carlos Sainz <b>55</b></p><p>Alexander Albon <b>23</b></p></div></article>
+        <article style="--team:#e10000"><span>09</span><h3>Audi</h3><div><p>Nico Hülkenberg <b>27</b></p><p>Gabriel Bortoleto <b>5</b></p></div></article>
+        <article style="--team:#00665e"><span>10</span><h3>Aston Martin</h3><div><p>Fernando Alonso <b>14</b></p><p>Lance Stroll <b>18</b></p></div></article>
+        <article style="--team:#9b1c2e"><span>11</span><h3>Cadillac</h3><div><p>Sergio Pérez <b>11</b></p><p>Valtteri Bottas <b>77</b></p></div></article>
+      </div>
+      <p class="grid-source">2026 line-up · verified June 2026 against Formula 1's official team roster</p>
+    </section>
+
+    <section class="legends section-pad" id="legends">
+      <div class="section-head"><div><p class="section-index">04 / ICONS</p><h2>THE ONES WHO<br>CHANGED EVERYTHING.</h2></div><p>Different eras. Different machines. The same rare ability to make the impossible look inevitable.</p></div>
+      <div class="legend-gallery">
+        <article class="legend-card reveal">
+          <figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Juan%20Manuel%20Fangio%20-%202.jpg?width=800" alt="Juan Manuel Fangio in a black and white portrait" /></figure>
+          <div><span>ARG / 1911–1995</span><strong>05</strong><h3>Juan Manuel<br>Fangio</h3><p>Five titles with four constructors. The benchmark of Formula 1's first age.</p></div>
+        </article>
+        <article class="legend-card reveal">
+          <figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Ayrton%20Senna%208%20(cropped).jpg?width=900" alt="Ayrton Senna portrait" /></figure>
+          <div><span>BRA / 1960–1994</span><strong>03</strong><h3>Ayrton<br>Senna</h3><p>Qualifying intensity, wet-weather genius and a legacy larger than racing.</p></div>
+        </article>
+        <article class="legend-card reveal">
+          <figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Schumacher.jpg?width=900" alt="Michael Schumacher portrait" /></figure>
+          <div><span>GER / 1969</span><strong>07</strong><h3>Michael<br>Schumacher</h3><p>Relentless precision transformed Ferrari and rewrote the record book.</p></div>
+        </article>
+        <article class="legend-card reveal">
+          <figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Lewis%20Hamilton%20portrait.jpg?width=900" alt="Lewis Hamilton portrait in 2008" /></figure>
+          <div><span>GBR / 1985</span><strong>07</strong><h3>Lewis<br>Hamilton</h3><p>Seven titles, record-breaking longevity and influence far beyond the paddock.</p></div>
+        </article>
+      </div>
+      <p class="image-credit">Portraits: Wikimedia Commons · individual Creative Commons and public-domain licences apply.</p>
+    </section>
+
+    <section class="circuits section-pad" id="circuits">
+      <div class="section-head"><div><p class="section-index">05 / CIRCUITS</p><h2>THE WORLD<br>IS THE ARENA</h2></div><p>Permanent temples, city streets, desert nights. No two circuits ask the same question of car or driver.</p></div>
+      <div class="track-console">
+        <div class="track-list" role="tablist" aria-label="Legendary circuits">
+          <button role="tab" aria-selected="true" data-track="monaco"><span>01</span> Monaco <i>MC</i></button>
+          <button role="tab" aria-selected="false" data-track="monza"><span>02</span> Monza <i>IT</i></button>
+          <button role="tab" aria-selected="false" data-track="suzuka"><span>03</span> Suzuka <i>JP</i></button>
+          <button role="tab" aria-selected="false" data-track="silverstone"><span>04</span> Silverstone <i>GB</i></button>
+        </div>
+        <div class="track-display">
+          <svg class="track-map" viewBox="0 0 600 460" aria-label="Circuit outline"><path class="track-shadow" d="M126 293 C75 224 109 118 200 119 C274 120 299 171 350 157 C420 139 487 172 492 233 C497 297 435 317 406 354 C364 409 288 382 264 332 C239 280 165 346 126 293Z"/><path class="track-path" d="M126 293 C75 224 109 118 200 119 C274 120 299 171 350 157 C420 139 487 172 492 233 C497 297 435 317 406 354 C364 409 288 382 264 332 C239 280 165 346 126 293Z"/><circle class="track-dot" cx="126" cy="293" r="7"/></svg>
+          <div class="track-data"><p>MONACO GRAND PRIX</p><div><span>Length<strong data-stat="length">3.337 km</strong></span><span>Turns<strong data-stat="turns">19</strong></span><span>Character<strong data-stat="type">Street</strong></span></div><blockquote data-stat="quote">“Precision measured in millimetres.”</blockquote></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="impact" id="impact">
+      <div class="impact-bg" aria-hidden="true">F1</div>
+      <p class="section-index">06 / IMPACT</p>
+      <h2 class="reveal">MORE THAN<br><span>A RACE.</span></h2>
+      <div class="impact-grid">
+        <article class="reveal"><strong data-count="24">0</strong><span>Rounds in a modern global season</span></article>
+        <article class="reveal"><strong data-count="5">0</strong><span>Continents united by the calendar</span></article>
+        <article class="reveal"><strong data-count="350">0</strong><span>KM/H at the edge of possibility</span></article>
+      </div>
+      <p class="impact-copy reveal">Formula 1 is laboratory, theatre and global language. Its pursuit of lighter materials, smarter energy use and safer structures has influenced mobility far beyond the circuit.</p>
+    </section>
+
+    <section class="finale">
+      <div class="light-bank" aria-label="Five red starting lights"><i></i><i></i><i></i><i></i><i></i></div>
+      <p>THE RACE NEVER STOPS.</p><a href="#top">Run it again <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#top"><span>A</span>PEX</a><p>An independent editorial experience celebrating Formula 1 engineering.</p><p>Designed for speed / 2026</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
